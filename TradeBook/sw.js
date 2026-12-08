@@ -1,6 +1,6 @@
 // Service Worker: アプリシェルをキャッシュしオフライン閲覧を可能にする。
 // データの正は Google Drive。ここがキャッシュするのはアプリのコードと銘柄リストのみ。
-const CACHE = "tradebook-shell-v286";
+const CACHE = "tradebook-shell-v287";
 const ASSETS = [
   "./index.html",
   "./css/style.css",
